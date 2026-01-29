@@ -1,0 +1,34 @@
+# Compiled classes
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build directories
+out/
+bin/
+build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Gradle
+.gradle/
+gradle/
+
+# Misc
+*.log
+*.jar
